@@ -7,11 +7,11 @@ Looking for computer vision and ML engineering roles in Korea. Portfolio: [abdul
 
 | Problem | Result | Repo |
 |---|---|---|
-| Find surface defects on factory parts without defect labels | MVTec AD bottle: image AUROC 1.00, pixel AUROC 0.987 (Wide-ResNet-50-2, PatchCore-style) | [portfolio](https://abdulbaasit98.github.io) |
+| Find surface defects on factory parts without defect labels | MVTec AD bottle: image AUROC 1.00, pixel AUROC 0.987 (Wide-ResNet-50-2, PatchCore-style) | [anomaly-mvtec](https://github.com/Abdulbaasit98/anomaly-mvtec) |
 | Make YOLOv8 detection fast enough for real-time serving | TensorRT FP16 0.65 ms/image on L4, 11.5x faster than PyTorch, mAP50-95 0.3733 vs 0.3738 | [yolov8-onnx-tensorrt](https://github.com/Abdulbaasit98/yolov8-onnx-tensorrt) · [yolov8-serving](https://github.com/Abdulbaasit98/yolov8-serving) |
 | Answer questions over research papers with cited sources | LangGraph agent raised chunk Recall@5 from 0.56 to 0.67 (52 questions, 14 papers) | [rag-cv-papers](https://github.com/Abdulbaasit98/rag-cv-papers) |
 
-**Also:** [yolov8-tracking](https://github.com/Abdulbaasit98/yolov8-tracking) (YOLOv8 + ByteTrack on MOT17) · [rag-embedding-eval](https://github.com/Abdulbaasit98/rag-embedding-eval) (BM25 vs. TF-IDF vs. dense retrieval) · [lora-benchmark](https://github.com/Abdulbaasit98/lora-benchmark) (LoRA rank sweep on KLUE-YNAT, in progress) · [traffic-switch](https://github.com/Abdulbaasit98/traffic-switch) (OpenCV congestion detection)
+**Also:** [yolov8-tracking](https://github.com/Abdulbaasit98/yolov8-tracking) (YOLOv8 + ByteTrack on MOT17) · [rag-embedding-eval](https://github.com/Abdulbaasit98/rag-embedding-eval) (BM25 vs. TF-IDF vs. dense retrieval) · [lora-benchmark](https://github.com/Abdulbaasit98/lora-benchmark) (LoRA rank sweep on KLUE-YNAT: rank 4 matches rank 16 within seed noise with 37% fewer trainable parameters) · [traffic-switch](https://github.com/Abdulbaasit98/traffic-switch) (OpenCV congestion detection)
 
 ### Research
 
