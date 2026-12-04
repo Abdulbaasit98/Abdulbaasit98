@@ -1,19 +1,21 @@
 ## Abdulvosit Abduganiev
 
-M.S. candidate in IT Engineering at **SeoulTech** (Smart Media & Network Lab, advisor Prof. Dong Ho Kim), expected February 2027. I work on computer vision and 3D vision, with a focus on 3D Gaussian Splatting.
+Computer vision / ML engineer (new graduate). M.S. candidate in IT Engineering at **SeoulTech**, graduating February 2027. I train vision models in PyTorch and deploy them.
+Looking for computer vision and ML engineering roles in Korea. Portfolio: [abdulbaasit98.github.io](https://abdulbaasit98.github.io) · [LinkedIn](https://www.linkedin.com/in/abdulvosit-abduganiev-619764203)
 
-**Current research:** semantic-aware layer assignment for progressive 3DGS streaming, built on LapisGS. Mask2Former segmentation is transferred to 3D Gaussians and used in layer construction. Object-region LPIPS improved in 8 of 8 experiments (4 scenes × 2 seeds) with no extra data transmitted.
+### Key projects
 
-**Projects**
-- **PointWOLF reproduction:** reproduced PointWOLF on DGCNN (93.03% vs. 93.2% reported) and tested a curvature-weighted anchor variant on ModelNet40-C across two seeds
-- **traffic-switch:** MOG2 background subtraction and Farneback optical flow (OpenCV)
-- **job-fit-studio:** agentic job-matching pipeline with TF-IDF matching and Gmail draft creation; 59 automated tests; deployed on Streamlit Cloud
-- **shortform-harness:** two-stage short-video generation pipeline (Gemini Files API, ffmpeg, Tesseract OCR) with LLM-as-judge evaluation
+| Problem | Result | Repo |
+|---|---|---|
+| Find surface defects on factory parts without defect labels | MVTec AD bottle: image AUROC 1.00, pixel AUROC 0.987 (Wide-ResNet-50-2, PatchCore-style) | [portfolio](https://abdulbaasit98.github.io) |
+| Make YOLOv8 detection fast enough for real-time serving | TensorRT FP16 0.65 ms/image on L4, 11.5x faster than PyTorch, mAP50-95 0.3733 vs 0.3738 | [yolov8-onnx-tensorrt](https://github.com/Abdulbaasit98/yolov8-onnx-tensorrt) · [yolov8-serving](https://github.com/Abdulbaasit98/yolov8-serving) |
+| Answer questions over research papers with cited sources | LangGraph agent raised chunk Recall@5 from 0.56 to 0.67 (52 questions, 14 papers) | [rag-cv-papers](https://github.com/Abdulbaasit98/rag-cv-papers) |
 
-**Stack:** Python · PyTorch · OpenCV · CUDA (extension builds) · Google Colab (A100/L4)
+**Also:** [yolov8-tracking](https://github.com/Abdulbaasit98/yolov8-tracking) (YOLOv8 + ByteTrack on MOT17) · [rag-embedding-eval](https://github.com/Abdulbaasit98/rag-embedding-eval) (BM25 vs. TF-IDF vs. dense retrieval) · [lora-benchmark](https://github.com/Abdulbaasit98/lora-benchmark) (LoRA rank sweep on KLUE-YNAT, in progress) · [traffic-switch](https://github.com/Abdulbaasit98/traffic-switch) (OpenCV congestion detection)
 
-**Languages:** Uzbek (native) · Korean (TOPIK 3) · English
+### Research
 
-Looking for computer vision / 3D vision ML roles in Korea, available to start as soon as possible.
+Semantic-aware layer assignment for progressive 3D Gaussian Splatting streaming, built on LapisGS (Smart Media & Network Lab, advisor Prof. Dong Ho Kim). Mask2Former segmentation is transferred to 3D Gaussians and used in layer construction.
 
-[LinkedIn](https://www.linkedin.com/in/abdulvosit-abduganiev-619764203)
+**Stack:** Python · PyTorch · OpenCV · ONNX Runtime · TensorRT · FastAPI · Docker · CUDA (extension builds)
+**Languages:** Uzbek (native) · Korean (KIIP Level 4, TOPIK 3) · English (IELTS 6.5)
